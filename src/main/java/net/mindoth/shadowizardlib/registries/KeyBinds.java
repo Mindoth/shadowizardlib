@@ -1,6 +1,6 @@
 package net.mindoth.shadowizardlib.registries;
 
-import net.mindoth.shadowizardlib.ShadoWizardLib;
+import net.mindoth.shadowizardlib.ShadowizardLib;
 import net.minecraft.client.settings.KeyBinding;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
@@ -20,6 +20,6 @@ public class KeyBinds {
     }
 
     private static KeyBinding create(String name, int key) {
-        return new KeyBinding("key." + ShadoWizardLib.MOD_ID + "." + name, key, "key.category." + ShadoWizardLib.MOD_ID);
+        return new KeyBinding("key." + ShadowizardLib.MOD_ID + "." + name, key, "key.category." + ShadowizardLib.MOD_ID);
     }
 }
